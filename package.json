@@ -2,7 +2,7 @@
   "name": "create-trapar-waves",
   "type": "commonjs",
   "version": "2.0.2",
-  "packageManager": "pnpm@12.25.1",
+  "packageManager": "pnpm@12.26.0",
   "description": "",
   "publishConfig": {
     "access": "public"
