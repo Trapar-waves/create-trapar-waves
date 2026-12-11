@@ -47,7 +47,7 @@
   },
   "devDependencies": {
     "@npm/types": "^2.1.0",
-    "@renton/eslint-config": "^2.0.0",
+    "@renton/eslint-config": "^2.1.0",
     "@rslib/core": "^1.1.2",
     "@types/node": "^26.6.11",
     "@types/yargs": "^17.0.35",
