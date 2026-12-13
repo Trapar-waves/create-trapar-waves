@@ -1,7 +1,7 @@
 {
   "name": "create-trapar-waves",
   "type": "commonjs",
-  "version": "2.0.2",
+  "version": "2.0.3",
   "packageManager": "pnpm@12.29.0",
   "description": "Scaffold any Trapar Waves template interactively — pnpm create trapar-waves.",
   "publishConfig": {
