@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="../assets/readme/logo.svg" width="56" height="56" alt="Trapar Waves">
+</p>
+
 # create-trapar-waves
 
 ![npm version](https://img.shields.io/npm/v/create-trapar-waves)
@@ -11,9 +15,19 @@
 
 [English](../README.md) | [中文](./README-CN.md) | [Русский язык](./README-RU.md)
 
-> キュレーションされたテンプレートからプロジェクトをダウンロード・作成するためのプロジェクトスキャフォールディング CLI ツール。Rstack エコシステム（Rsbuild/Rspack/Rslib）を活用し、最適なビルド性能を実現。
+> 任意の Trapar Waves テンプレートを対話的に生成——pnpm create trapar-waves。
 
-![create-trapar-waves hero](../assets/readme/hero.svg)
+![Create Trapar Waves](../assets/readme/hero.svg)
+
+## 目次
+
+- [前提条件](#前提条件)
+- [インストール](#インストール)
+- [使用方法](#使用方法)
+- [🧹 チェックリスト](#-チェックリスト)
+- [🧭 どれを選ぶか](#-どれを選ぶか)
+- [👤 作者](#-作者)
+- [🔗 リンク](#-リンク)
 
 ![Features](../assets/readme/headers/features.svg)
 
@@ -117,15 +131,32 @@ bunx create-trapar-waves
 └── package.json      # プロジェクトの依存関係とスクリプト
 ```
 
+## 🧹 チェックリスト
+
+- [ ] `package.json` の `name` と `description` を変更する
+- [ ] ページタイトルと favicon を差し替える
+- [ ] `LICENSE` の著作権者を変更する
+- [ ] `release.yml`（npm へ公開されます）と不要な `pages.yml` を削除する
+- [ ] サブパス配下にデプロイする場合は `BASE_PATH` を設定する
+- [ ] サンプルデータを削除する
+
+## 🧭 どれを選ぶか
+
+| テンプレート | こんなときに |
+|---|---|
+| React Tailwind | 最小構成の React + Tailwind ベースが欲しい |
+| React Mantine Tailwind | 既製の Mantine コンポーネントと Tailwind ユーティリティを併用したい |
+| React TanStack | 型安全なルーティングとサーバー状態キャッシュが欲しい |
+| React Ant Design Pro | エンタープライズ向け管理画面の骨組みが欲しい |
+| React Three MapLibre | MapLibre 上で 3D マップを描きたい |
+| React VisGL MapLibre | Deck.gl で大規模な地理空間可視化をしたい |
+| Vue Tailwind | 最小構成の Vue 3 ベースが欲しい |
+| CLI Template | バンドルと色付きログを備えた Node CLI が欲しい |
+| LLM Template | テスト付きの型安全な AI アプリが欲しい |
+
 ![Contributing](../assets/readme/headers/contributing.svg)
 
-コントリビュートを歓迎します！以下の手順に従ってコントリビュートしてください：
-
-1. リポジトリをフォーク
-2. 機能ブランチを作成（`git checkout -b feature/amazing-feature`）
-3. 変更をコミット（`git commit -m 'Add some amazing feature'`）
-4. ブランチにプッシュ（`git push origin feature/amazing-feature`）
-5. Pull Request を作成
+コントリビューションは歓迎します——[組織のコントリビューションガイド](https://github.com/Trapar-waves/.github/blob/main/CONTRIBUTING.md) をご覧ください。質問は [Discussions](https://github.com/Trapar-waves/create-trapar-waves/discussions) へ。
 
 ![License](../assets/readme/headers/license.svg)
 
@@ -133,10 +164,18 @@ MIT License © 2023-Present Trapar Waves
 
 ## 👤 作者
 
-- **Rikka：** [admin@rikka.cc](mailto:admin@rikka.cc)
+- **Rikka:** [admin@rikka.cc](mailto:admin@rikka.cc)
 - **GitHub プロフィール：** [Muromi-Rikka](https://github.com/Muromi-Rikka)
 
 ## 🔗 リンク
 
-- **リポジトリ：** [https://github.com/Trapar-waves/create-trapar-waves](https://github.com/Trapar-waves/create-trapar-waves)
-- **Issues：** [https://github.com/Trapar-waves/create-trapar-waves/issues](https://github.com/Trapar-waves/create-trapar-waves/issues)
+- **リポジトリ：** https://github.com/Trapar-waves/create-trapar-waves
+- **イシュー：** https://github.com/Trapar-waves/create-trapar-waves/issues
+- **ディスカッション：** https://github.com/Trapar-waves/create-trapar-waves/discussions
+- **ライブサイト：** https://trapar-waves.github.io/website/
+- **ウェブサイト：** https://trapar-waves.github.io/website/
+- **ドキュメント：** https://trapar-waves.github.io/website/docs/
+
+---
+
+名前は『エウレカセブン』のトラパー・ウェイヴに由来しています。

@@ -3,17 +3,17 @@
   "type": "commonjs",
   "version": "2.0.2",
   "packageManager": "pnpm@12.29.0",
-  "description": "",
+  "description": "Scaffold any Trapar Waves template interactively — pnpm create trapar-waves.",
   "publishConfig": {
     "access": "public"
   },
   "author": {
-    "email": "admin@rikka.cc",
     "name": "Rikka",
+    "email": "admin@rikka.cc",
     "url": "https://github.com/Muromi-Rikka"
   },
   "license": "MIT",
-  "homepage": "https://github.com/Trapar-waves/create-trapar-waves",
+  "homepage": "https://trapar-waves.github.io/website/docs/",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/Trapar-waves/create-trapar-waves.git"
@@ -21,7 +21,18 @@
   "bugs": {
     "url": "https://github.com/Trapar-waves/create-trapar-waves/issues"
   },
-  "keywords": [],
+  "keywords": [
+    "scaffolding",
+    "create-app",
+    "cli",
+    "templates",
+    "react",
+    "vue",
+    "typescript",
+    "rsbuild",
+    "rspack",
+    "npm"
+  ],
   "main": "index.js",
   "bin": {
     "create-trapar-waves": "bin/run"

@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/readme/logo.svg" width="56" height="56" alt="Trapar Waves">
+</p>
+
 # create-trapar-waves
 
 ![npm version](https://img.shields.io/npm/v/create-trapar-waves)
@@ -7,13 +11,21 @@
 ![GitHub Actions Workflow Status](https://img.shields.io/github/actions/workflow/status/Trapar-waves/create-trapar-waves/release.yml)
 ![Renovate](https://img.shields.io/badge/renovate-enabled-blue)
 
----
-
 [中文](./readme/README-CN.md) | [日本語](./readme/README-JP.md) | [Русский язык](./readme/README-RU.md)
 
-> A project scaffolding CLI tool for downloading and creating projects from curated templates, leveraging the Rstack ecosystem (Rsbuild/Rspack/Rslib) for optimal build performance.
+> Scaffold any Trapar Waves template interactively — pnpm create trapar-waves.
 
-![create-trapar-waves hero](assets/readme/hero.svg)
+![Create Trapar Waves](assets/readme/hero.svg)
+
+## Table of contents
+
+- [Prerequisites](#prerequisites)
+- [Installation](#installation)
+- [Usage](#usage)
+- [🧹 Checklist](#-checklist)
+- [🧭 Which template?](#-which-template)
+- [👤 Author](#-author)
+- [🔗 Links](#-links)
 
 ![Features](assets/readme/headers/features.svg)
 
@@ -40,45 +52,25 @@
 
 See the [package.json](./package.json) for a full list of dependencies.
 
-![Available Templates](assets/readme/headers/templates.svg)
-
-All templates leverage the powerful Rstack ecosystem (Rsbuild/Rspack/Rslib) for optimal build performance:
-
-| Template | Description |
-|----------|-------------|
-| `cli-template` | CLI development template with TypeScript, tsup, consola, and picocolors |
-| `llm-template` | LLM application development template with AI tools, Zod, Vitest, and Rslib |
-| `react-antd-pro` | Enterprise app template based on React 19 and Ant Design Pro 5 with TanStack toolchain |
-| `react-mantine-tailwind` | Modern UI template integrating Mantine UI and Tailwind CSS |
-| `react-tailwind` | React + Tailwind CSS starter with Rsbuild, TypeScript, and ESLint |
-| `react-tanstack` | Production-ready React template with TanStack Query/Router |
-| `react-three-maplibre` | 3D geospatial visualization library with Three.js, MapLibre, and AntV |
-| `react-visgl-maplibre` | Geospatial 3D rendering with Three.js, Deck.gl, and MapLibre |
-| `vue-tailwind` | Vue 3 + Tailwind CSS starter with modern development tools |
-
 ![Getting Started](assets/readme/headers/getting-started.svg)
 
-## Prerequisites
+### Prerequisites
 
-- Node.js (>= 18.x recommended)
-- Package manager (npm, yarn, pnpm, or bun)
+- Node.js >= 24
+- pnpm, npm, or bun
 
 ### Installation
 
-Install globally:
+```bash
+pnpm create trapar-waves
+```
+
+Alternative package managers:
 
 ```bash
-# npm
-npm install -g create-trapar-waves
-
-# yarn
-yarn global add create-trapar-waves
-
-# pnpm
-pnpm add -g create-trapar-waves
-
-# bun
-bun add -g create-trapar-waves
+npm create trapar-waves
+pnpm dlx create-trapar-waves
+bunx create-trapar-waves
 ```
 
 ### Usage
@@ -86,20 +78,10 @@ bun add -g create-trapar-waves
 Create a new project interactively:
 
 ```bash
-# Via pnpm create (Recommended)
 pnpm create trapar-waves
-
-# Via npx
-npx create-trapar-waves
-
-# Via pnpm dlx
-pnpm dlx create-trapar-waves
-
-# Via bunx
-bunx create-trapar-waves
 ```
 
-Follow the interactive prompts to select a template and configure your project.
+Follow the interactive prompts to name your project, pick a template, and configure the setup. The latest template tarball is fetched from the npm registry configured on your machine.
 
 ![Project Structure](assets/readme/headers/project-structure.svg)
 
@@ -117,15 +99,32 @@ Follow the interactive prompts to select a template and configure your project.
 └── package.json      # Project dependencies and scripts
 ```
 
+## 🧹 Checklist
+
+- [ ] Update `name` and `description` in `package.json`
+- [ ] Replace the page title and favicon
+- [ ] Change the copyright holder in `LICENSE`
+- [ ] Delete `release.yml` (it publishes to npm) and any `pages.yml` you do not need
+- [ ] Set `BASE_PATH` when deploying under a sub-path
+- [ ] Remove the demo data
+
+## 🧭 Which template?
+
+| Template | Choose it when you need |
+|---|---|
+| React Tailwind | the smallest React + Tailwind base |
+| React Mantine Tailwind | ready-made Mantine components plus Tailwind utilities |
+| React TanStack | type-safe routing and server-state caching |
+| React Ant Design Pro | an enterprise admin or dashboard shell |
+| React Three MapLibre | 3D maps on MapLibre |
+| React VisGL MapLibre | large-scale geospatial visualisation with Deck.gl |
+| Vue Tailwind | a minimal Vue 3 base |
+| CLI Template | a Node CLI with bundling and colored logs |
+| LLM Template | a typed AI app with tests |
+
 ![Contributing](assets/readme/headers/contributing.svg)
 
-Contributions are welcome and greatly appreciated! Please follow these steps to contribute:
-
-1. Fork the repository
-2. Create your feature branch (`git checkout -b feature/amazing-feature`)
-3. Commit your changes (`git commit -m 'Add some amazing feature'`)
-4. Push to the branch (`git push origin feature/amazing-feature`)
-5. Open a Pull Request
+Contributions are welcome — see the [organization contributing guide](https://github.com/Trapar-waves/.github/blob/main/CONTRIBUTING.md), and open questions in [Discussions](https://github.com/Trapar-waves/create-trapar-waves/discussions).
 
 ![License](assets/readme/headers/license.svg)
 
@@ -138,5 +137,12 @@ MIT License © 2023-Present Trapar Waves
 
 ## 🔗 Links
 
-- **Repository:** [https://github.com/Trapar-waves/create-trapar-waves](https://github.com/Trapar-waves/create-trapar-waves)
-- **Issues:** [https://github.com/Trapar-waves/create-trapar-waves/issues](https://github.com/Trapar-waves/create-trapar-waves/issues)
+- **Repository:** https://github.com/Trapar-waves/create-trapar-waves
+- **Issues:** https://github.com/Trapar-waves/create-trapar-waves/issues
+- **Discussions:** https://github.com/Trapar-waves/create-trapar-waves/discussions
+- **Live site:** https://trapar-waves.github.io/website/
+- **Docs:** https://trapar-waves.github.io/website/docs/
+
+---
+
+Named after the trapar waves of Eureka Seven — we just build templates that ride them.
